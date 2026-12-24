@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture",
-  "build": 12,
-  "version": "0.5.2",
+  "build": 13,
+  "version": "0.5.3",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.5.2-alfa-build-012/AlgeWatch_Manager_0.5.2.apk",
-  "sha256": "f947884dae81ccf873b85887f950f84e07e83a09623f91355680eaac54313ada",
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.5.3-alfa-build-013/AlgeWatch_Manager_0.5.3.apk",
+  "sha256": "c0f86971ad1c3a1e1908a1fd823f362779146a5714321ebddd43c8bb866e0d0a",
   "size": 1833063,
-  "notes": "Verde Lima ampliado; Titânio e Onda Azul refinados; criador de mostradores com papel de parede, tamanho, posição, cores, gradiente e desfoque. Novos formatos em validação física."
+  "notes": "Compatibilidade V1 reconstruída; Onda Azul corrigido em laboratório; teste físico de hora dinâmica e gesto pendente."
 }
