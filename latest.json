@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture",
-  "build": 17,
-  "version": "0.5.7",
+  "build": 19,
+  "version": "0.5.9",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.5.7-alfa-build-017/AlgeWatch_Manager_0.5.7.apk",
-  "sha256": "f54c09c64a4ed79fee3ff7ba2423e192f9016a2ccf88990c2728c33061da2a8d",
-  "size": 3636914,
-  "notes": "Dez novos mostradores, incluindo três analógicos, cenários e vidro pré-renderizado. Prisma Óptico e Brasa com campos de passos, calorias e batimentos. Novos modelos em teste físico."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.5.9-alfa-build-019/AlgeWatch_Manager_0.5.9.apk",
+  "sha256": "6d5838654bea6b546ce22163974ccb97a68ff18363988416b8d0af234165722c",
+  "size": 3022034,
+  "notes": "Quatro versões originais de vidro suave restauradas; experimentos de vidro grosso removidos da galeria; analógicos preservados. Testes locais aprovados."
 }
