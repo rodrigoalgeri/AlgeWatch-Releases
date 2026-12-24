@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture",
-  "build": 19,
-  "version": "0.5.9",
+  "build": 20,
+  "version": "0.6.0",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.5.9-alfa-build-019/AlgeWatch_Manager_0.5.9.apk",
-  "sha256": "6d5838654bea6b546ce22163974ccb97a68ff18363988416b8d0af234165722c",
-  "size": 3022034,
-  "notes": "Quatro versões originais de vidro suave restauradas; experimentos de vidro grosso removidos da galeria; analógicos preservados. Testes locais aprovados."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.0-alfa-build-020/AlgeWatch_Manager_0.6.0.apk",
+  "sha256": "d73d0f096b1a651e0930e9b84fc218377f6cf74b0c7f54fb61dc507ba613ced7",
+  "size": 7917378,
+  "notes": "Coleção de 30 novos mostradores aprovados: 29 incluídos e Golden Gate Dourado via importação pessoal. Cinco cerâmicas, paisagens, vidro óptico, analógicos e rotor central experimental. Modelos anteriores preservados. Testes locais aprovados; teste físico pendente."
 }
