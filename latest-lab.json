@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "package": "br.com.algeritec.algewatchcapture.lab",
+  "build": 23,
+  "version": "0.6.3",
+  "stage": "Alpha",
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.3-alfa-lab-build-023/AlgeWatch_LAB_0.6.3.apk",
+  "sha256": "da0794acbf53265a1096951732729cf3bce4362451480985399f5e29ad6e2c84",
+  "size": 10423553,
+  "notes": "23 novos mostradores, 20% de bateria mínima, ponteiros refinados. Modelos anteriores e editor mantidos. Canal LAB distinto; validação física pendente."
+}
