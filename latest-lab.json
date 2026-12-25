@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 26,
-  "version": "0.6.6",
+  "build": 27,
+  "version": "0.6.7",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.6-alfa-lab-build-026/AlgeWatch_LAB_0.6.6.apk",
-  "sha256": "14b013634db853fe38b80d61569a27d828f9680cc6d83e49c021cded1b14f9fa",
-  "size": 11014210,
-  "notes": "Órbita Titânio refinada: moldura externa removida, anéis com contorno individual e assinatura AlgeriTec. Preserva todos os modelos e mínimo de 20%."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.7-alfa-lab-build-027/AlgeWatch_LAB_0.6.7.apk",
+  "sha256": "029a595e2364e466d605531778400908c72a5e95f2fc6d7f56ab2d1f0bbdacf3",
+  "size": 11145445,
+  "notes": "Novo Órbita Porcelana: fundo claro perolado, grafite e safira, indicadores em relevo. Preserva Órbita Titânio, coleção anterior e mínimo de 20%."
 }
