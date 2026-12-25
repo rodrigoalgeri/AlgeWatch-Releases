@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 25,
-  "version": "0.6.5",
+  "build": 26,
+  "version": "0.6.6",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.5-alfa-lab-build-025/AlgeWatch_LAB_0.6.5.apk",
-  "sha256": "270b1b3431b0265195467645d94d262178fc06d14cbf8b65237d1e6a36e67238",
-  "size": 11026498,
-  "notes": "Órbita Titânio: mostrador premium, data completa, anéis de passos e calorias, BPM e bateria experimentais. Modelos anteriores e limite de 20% preservados. Validação física pendente."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.6-alfa-lab-build-026/AlgeWatch_LAB_0.6.6.apk",
+  "sha256": "14b013634db853fe38b80d61569a27d828f9680cc6d83e49c021cded1b14f9fa",
+  "size": 11014210,
+  "notes": "Órbita Titânio refinada: moldura externa removida, anéis com contorno individual e assinatura AlgeriTec. Preserva todos os modelos e mínimo de 20%."
 }
