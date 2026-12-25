@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 27,
-  "version": "0.6.7",
+  "build": 28,
+  "version": "0.6.8",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.7-alfa-lab-build-027/AlgeWatch_LAB_0.6.7.apk",
-  "sha256": "029a595e2364e466d605531778400908c72a5e95f2fc6d7f56ab2d1f0bbdacf3",
-  "size": 11145445,
-  "notes": "Novo Órbita Porcelana: fundo claro perolado, grafite e safira, indicadores em relevo. Preserva Órbita Titânio, coleção anterior e mínimo de 20%."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.8-alfa-lab-build-028/AlgeWatch_LAB_0.6.8.apk",
+  "sha256": "07f524e78fa65cdbd7327750fcb2c6d60efaea4cb24afb014068a8bda2016864",
+  "size": 13399972,
+  "notes": "Onze novos mostradores de relojoaria aprovados. Gravity Laranja híbrido experimental. Ponteiros e horários dinâmicos, coleção anterior preservada, mínimo de 20% e nenhuma alteração de firmware."
 }
