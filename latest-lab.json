@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 32,
-  "version": "0.7.2",
+  "build": 33,
+  "version": "0.7.3",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.2-alfa-lab-build-032/AlgeWatch_LAB_0.7.2.apk",
-  "sha256": "4cc58a1fae046de2fd83b2f1ed16986accbc94df3e08e5295dd78801367db514",
-  "size": 14878968,
-  "notes": "Horizonte em vidro: menu inferior e cartão Ultra PRO com profundidade, reflexo suave, contorno fino e translucidez. Galeria e ações superiores refinadas. Todos os mostradores preservados."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.3-alfa-lab-build-033/AlgeWatch_LAB_0.7.3.apk",
+  "sha256": "98c67ac1ce317800dba9053ecb47985753afacda3ccab3ce711f97b8a3855545",
+  "size": 15805098,
+  "notes": "Ícone adaptativo AlgeWatch para retirar a moldura branca do lançador. Arte C02, material Horizonte, mostradores e funções preservados."
 }
