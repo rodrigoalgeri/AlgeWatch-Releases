@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 31,
-  "version": "0.7.1",
+  "build": 32,
+  "version": "0.7.2",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.1-alfa-lab-build-031/AlgeWatch_LAB_0.7.1.apk",
-  "sha256": "34f68b5b871f0d725f27f94dcc3cb0061148456424fb615d50c1804b33e2cce7",
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.2-alfa-lab-build-032/AlgeWatch_LAB_0.7.2.apk",
+  "sha256": "4cc58a1fae046de2fd83b2f1ed16986accbc94df3e08e5295dd78801367db514",
   "size": 14878968,
-  "notes": "Horizonte refinado: nome AlgeWatch sem LAB, Ajustes e Sobre próprios, confirmação de envio arredondada, barra e dispositivo padronizados, editor e central de atualização com progresso real. Todos os mostradores preservados."
+  "notes": "Horizonte em vidro: menu inferior e cartão Ultra PRO com profundidade, reflexo suave, contorno fino e translucidez. Galeria e ações superiores refinadas. Todos os mostradores preservados."
 }
