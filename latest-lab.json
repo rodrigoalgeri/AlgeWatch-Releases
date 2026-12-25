@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 33,
-  "version": "0.7.3",
+  "build": 34,
+  "version": "0.7.4",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.3-alfa-lab-build-033/AlgeWatch_LAB_0.7.3.apk",
-  "sha256": "98c67ac1ce317800dba9053ecb47985753afacda3ccab3ce711f97b8a3855545",
-  "size": 15805098,
-  "notes": "Ícone adaptativo AlgeWatch para retirar a moldura branca do lançador. Arte C02, material Horizonte, mostradores e funções preservados."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.4-alfa-lab-build-034/AlgeWatch_LAB_0.7.4.apk",
+  "sha256": "bc9a64cfdbcf9cf5e7872276a286fcaea3863eb73a740e55a652ed9c5c1e32d9",
+  "size": 17103938,
+  "notes": "Novo estúdio digital e analógico: 25 coroas, 24 estilos de ponteiro, 24 fundos, texturas, data, tipografia, materiais, projetos locais e prévia ampliada. Obsidiana Carbono analógico/híbrido. Teste físico do novo híbrido pendente."
 }
