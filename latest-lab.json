@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 28,
-  "version": "0.6.8",
+  "build": 29,
+  "version": "0.6.9",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.8-alfa-lab-build-028/AlgeWatch_LAB_0.6.8.apk",
-  "sha256": "07f524e78fa65cdbd7327750fcb2c6d60efaea4cb24afb014068a8bda2016864",
-  "size": 13399972,
-  "notes": "Onze novos mostradores de relojoaria aprovados. Gravity Laranja híbrido experimental. Ponteiros e horários dinâmicos, coleção anterior preservada, mínimo de 20% e nenhuma alteração de firmware."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.9-alfa-lab-build-029/AlgeWatch_LAB_0.6.9.apk",
+  "sha256": "5778c022c39a136403d65843b0cd547fb9101ef3c887b86877b28b9b6025de85",
+  "size": 15235159,
+  "notes": "Nova interface Horizonte 09: fundo azul-petróleo, prévia central, galeria horizontal e menu Editor / Dispositivo / Enviar. Mostradores anteriores preservados. Teste visual no aparelho pendente."
 }
