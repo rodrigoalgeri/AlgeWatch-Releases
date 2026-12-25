@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatchcapture.lab",
-  "build": 24,
-  "version": "0.6.4",
+  "build": 25,
+  "version": "0.6.5",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.4-alfa-lab-build-024/AlgeWatch_LAB_0.6.4.apk",
-  "sha256": "16d37a6b1963d9cda8d907fc2dd8594ae2143c6793b60b7928af093a3db3835d",
-  "size": 10899361,
-  "notes": "Oito mostradores de demonstração convertidos em nativos com hora e data dinâmicas. Modelos anteriores e limite de 20% preservados. Validação física pendente."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.6.5-alfa-lab-build-025/AlgeWatch_LAB_0.6.5.apk",
+  "sha256": "270b1b3431b0265195467645d94d262178fc06d14cbf8b65237d1e6a36e67238",
+  "size": 11026498,
+  "notes": "Órbita Titânio: mostrador premium, data completa, anéis de passos e calorias, BPM e bateria experimentais. Modelos anteriores e limite de 20% preservados. Validação física pendente."
 }
