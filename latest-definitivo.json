@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatch",
-  "build": 38,
-  "version": "0.7.8",
+  "build": 39,
+  "version": "0.7.9",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.8-alfa-definitivo-build-038/AlgeWatch_0.7.8-alfa.apk",
-  "sha256": "25724eace01487af9871485546367fa1d86a3c92421e1f85adc042af46dfa1ce",
-  "size": 25538863,
-  "notes": "Obsidiana Carbono com bateria robusta (03), percentual nativo e barra fixa. Novo modelo disponível para teste físico. Estúdio com 20 molduras de bateria, tamanhos, cores e bordas editáveis; envio livre dos editados ainda bloqueado. Assinatura definitiva e demais mostradores preservados. Sem alteração de firmware."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.9-alfa-definitivo-build-039/AlgeWatch_0.7.9-alfa.apk",
+  "sha256": "3017c45598e6dd38501b1de32f3a7b6f9db3ea3888aba154624409c13b550edd",
+  "size": 28014799,
+  "notes": "Bateria numérica nativa em 58 variações: 40 Vértice, 8 Premium e 10 modelos anteriores. Obsidiana confirmado preservado. Testes automáticos de integridade e transporte aprovados; conferência física das novas variantes pendente. Híbridos bloqueados; sem alteração de firmware."
 }
