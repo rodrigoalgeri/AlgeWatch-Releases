@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatch",
-  "build": 37,
-  "version": "0.7.7",
+  "build": 38,
+  "version": "0.7.8",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.7-alfa-definitivo-build-037/AlgeWatch_0.7.7-alfa.apk",
-  "sha256": "5667329e94ed02bf1d0d2d9d69a94022c7e836a14246721b473329d9a761365b",
-  "size": 25436362,
-  "notes": "Corrige o reconhecimento do Ultra PRO no Estúdio e recupera o perfil Bluetooth previamente salvo. Todos os 48 novos mostradores e a assinatura definitiva preservados. Testes locais aprovados. O original analógico com bateria ainda exige teste físico; híbrido bloqueado."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.8-alfa-definitivo-build-038/AlgeWatch_0.7.8-alfa.apk",
+  "sha256": "25724eace01487af9871485546367fa1d86a3c92421e1f85adc042af46dfa1ce",
+  "size": 25538863,
+  "notes": "Obsidiana Carbono com bateria robusta (03), percentual nativo e barra fixa. Novo modelo disponível para teste físico. Estúdio com 20 molduras de bateria, tamanhos, cores e bordas editáveis; envio livre dos editados ainda bloqueado. Assinatura definitiva e demais mostradores preservados. Sem alteração de firmware."
 }
