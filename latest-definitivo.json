@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatch",
-  "build": 39,
-  "version": "0.7.9",
+  "build": 43,
+  "version": "0.7.13",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.9-alfa-definitivo-build-039/AlgeWatch_0.7.9-alfa.apk",
-  "sha256": "3017c45598e6dd38501b1de32f3a7b6f9db3ea3888aba154624409c13b550edd",
-  "size": 28014799,
-  "notes": "Bateria numérica nativa em 58 variações: 40 Vértice, 8 Premium e 10 modelos anteriores. Obsidiana confirmado preservado. Testes automáticos de integridade e transporte aprovados; conferência física das novas variantes pendente. Híbridos bloqueados; sem alteração de firmware."
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.13-alfa-definitivo-build-043/AlgeWatch_0.7.13-alfa.apk",
+  "sha256": "4ff105c50063bd60e91e91293863116d75fe47170d3e67ac1348486dff48a599",
+  "size": 40215430,
+  "notes": "105 coroas novas no Estúdio analógico (130 estilos ao todo), coleções Premium, Atelier, Signature e Numéricas, três larguras e cor ajustável. Rolagem vertical e carrosséis preservam a posição após seleção nos três editores. Testes de renderização, salvamento, rolagem, integridade e assinatura aprovados. Recursos e bateria nativa anteriores preservados. Sem alteração de firmware."
 }
