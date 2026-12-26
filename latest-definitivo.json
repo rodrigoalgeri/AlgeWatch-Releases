@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "br.com.algeritec.algewatch",
-  "build": 36,
-  "version": "0.7.6",
+  "build": 37,
+  "version": "0.7.7",
   "stage": "Alpha",
-  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.6-alfa-definitivo-build-036/AlgeWatch_0.7.6-alfa.apk",
-  "sha256": "bfda66f9fe96ca30777f1cff5e47fccfcb4920f156cc5d3373465bf847799361",
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.7-alfa-definitivo-build-037/AlgeWatch_0.7.7-alfa.apk",
+  "sha256": "5667329e94ed02bf1d0d2d9d69a94022c7e836a14246721b473329d9a761365b",
   "size": 25436362,
-  "notes": "40 variações Vértice e oito modelos Premium com recursos nativos para envio. Prévia e seleção de cores. Autenticação Refúgio e Central de atualizações. Testes locais aprovados; validação física dos novos mostradores pendente. Híbrido bloqueado. Nenhuma alteração de firmware."
+  "notes": "Corrige o reconhecimento do Ultra PRO no Estúdio e recupera o perfil Bluetooth previamente salvo. Todos os 48 novos mostradores e a assinatura definitiva preservados. Testes locais aprovados. O original analógico com bateria ainda exige teste físico; híbrido bloqueado."
 }
