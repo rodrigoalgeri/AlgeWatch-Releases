@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "package": "br.com.algeritec.algewatch",
+  "build": 36,
+  "version": "0.7.6",
+  "stage": "Alpha",
+  "apk_url": "https://github.com/rodrigoalgeri/AlgeWatch-Releases/releases/download/v0.7.6-alfa-definitivo-build-036/AlgeWatch_0.7.6-alfa.apk",
+  "sha256": "bfda66f9fe96ca30777f1cff5e47fccfcb4920f156cc5d3373465bf847799361",
+  "size": 25436362,
+  "notes": "40 variações Vértice e oito modelos Premium com recursos nativos para envio. Prévia e seleção de cores. Autenticação Refúgio e Central de atualizações. Testes locais aprovados; validação física dos novos mostradores pendente. Híbrido bloqueado. Nenhuma alteração de firmware."
+}
